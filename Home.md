@@ -1,1 +1,1 @@
-Welcome to the bee wiki!
+Hello wiki.
